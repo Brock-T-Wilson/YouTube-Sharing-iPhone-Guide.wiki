@@ -1,16 +1,22 @@
 
 
 
-# Table of Contents
-1. [Sharing Youtube Videos via iPhone/Youtube App](#My-Topic-Title)
-2. [Mobile Youtube App](#my-topic-subtitle)
+# Sharing Youtube Videos via iPhone (Youtube App) 
+## Youtube Mobile App
+_Why Youtube Mobile App?_
+* Optimized for smartphones with gesture controls, full-screen playback, and smoother navigation.
+* Designed for touch interaction, making it faster and easier to use than a mobile browser.
+* Offline viewing allowing users to download videos and watch without internet connection.
+* Instant alerts push notifications and real-time updates capability.
+* Access to mobile-only features such as YouTube Shorts.
+* Playback features such as Tap-to-seek, Auto-rotation, full-screen, and Picture-in-picture are more seamless in the app.
+* Supports background play and multitasking. (Youtube Premium needed)
+* Personalized recommendations and discovery using algorithms to deliver customized home feeds, suggested videos, and previews. 
+* Integrated ecosystem integrates YouTube Music, Live streaming, and Playlists.
+* Faster performance than browser.
 
+_How to install YouTube App_
 
-# Sharing Youtube Videos via iPhone/Youtube App 
-## My topic subtitle
-Here comes my text. The next one is a set of steps:
-1. Step 1.
-2. Step 2....
 
 [BrockWilson19@gmail.com]
 * 1. 1. 1. 
