@@ -16,7 +16,10 @@ _Why Youtube Mobile App?_
 * Faster performance than browser.
 
 _How to install YouTube App_
-
+1. Go to App Store on your iPhone device.
+2. Type "Youtube" in the search bar at the bottom of the screen.
+3. Find "Youtube App" and click the "Get" icon next to it.
+4. Click "Install" icon and type correct Apple account information to allow downloading.
 
 [BrockWilson19@gmail.com]
 * 1. 1. 1. 
