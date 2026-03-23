@@ -15,6 +15,9 @@ _Why Youtube Mobile App?_
 * Integrated ecosystem integrates YouTube Music, Live streaming, and Playlists.
 * Faster performance than browser.
 
+`Prerequisites`:
+To share YouTube videos via YouTube App, you must download the YouTube App to your iPhone mobile device.
+
 _How to install YouTube App_
 1. Go to App Store on your iPhone device.
 2. Type "Youtube" in the search bar at the bottom of the screen.
