@@ -10,11 +10,11 @@ _Why use YouTube Mobile App?_
 * Designed for touch interaction, making it faster and easier to use than a mobile browser.
 * Offline viewing allows users to download videos and watch without internet connection.
 * Instant alerts with push notification and real-time updates capability.
-* Access to mobile-only features such as Youtube Shorts.
+* Access to mobile-only features such as YouTube Shorts.
 * Video playback features such as Tap-to-seek, Auto-rotation, full-screen, and picture-in-picture.
-* Background play and multitasking. (Youtube Premium is needed)
+* Background play and multitasking. (YouTube Premium is needed)
 * Personalized recommendations and discovery using algorithms to deliver customized home feeds, suggested videos, and previews.
-* Integrates with Youtube Music, Live streaming, and Playlists.
+* Integrates with YouTube Music, Live streaming, and Playlists.
 * Faster performance than a browser. 
 
 `Prerequisites` To share YouTube videos via YouTube App, you must download the YouTube App to your iPhone device.
