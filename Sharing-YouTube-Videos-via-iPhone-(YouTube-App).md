@@ -22,26 +22,18 @@ _Why use YouTube Mobile App?_
 _How to download YouTube Mobile App_
 1. Go to App Store on your Apple iPhone.
 2. Type "YouTube" in the search bar at the bottom of the screen.
-3. Find "YouTube App" and click the "Get" icon next to it.
+3. Find "YouTube" App and click the "Get" icon next to it.
 4. Click "Install" icon and sign into correct Apple account information to allow downloading.
 
+## Video Access and Sharing
+_How to share a video_
+1. Find and click "YouTube" App icon on your iPhone device.
+2. Sign in or continue with the correct YouTube account information that you wish to use.
+3. Scroll through your YouTube video feed to find the video you want to share or click the search icon and type in the video description that you are searching for. Once finished typing in the description, click on the "search" icon on your iPhone keyboard.
+4. 
+
 [BrockWilson19@gmail.com]
-* 1. 1. 1. 
-1. 
-1. 
 
-> text for a quote 
-
-| col1 | col2| col3 |
---- | --- | ---
-
-Tables in the wiki:
-
-| **Information type** | **Description** |
- --- | ---
-| Concept | Use it to provide conceptual information, answering the question "What is this?" |
-| Task | Use it to provide instructional information, answering the question "How to do this?" |
-| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 
 
