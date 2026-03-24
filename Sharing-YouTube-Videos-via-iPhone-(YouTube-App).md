@@ -22,7 +22,8 @@ _Why use YouTube Mobile App?_
 _How to download YouTube Mobile App_
 1. Go to App Store on your Apple iPhone.
 2. Type "YouTube" in the search bar at the bottom of the screen.
-3. 
+3. Find "YouTube App" and click the "Get" icon next to it.
+4. Click "Install" icon and sign into correct Apple account information to allow downloading.
 
 [BrockWilson19@gmail.com]
 * 1. 1. 1. 
