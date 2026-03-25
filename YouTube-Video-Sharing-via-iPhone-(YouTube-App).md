@@ -1,10 +1,8 @@
 ## Table of Contents
+- [YouTube Mobile App](#youtube-mobile-app)
+- [Video Access](#video-access)
+- [Video Sharing](#video-sharing)
 
-
-
-
-
- 
 ## YouTube Mobile App
 _Why use YouTube Mobile App?_
 * Optimized for smartphones with gesture controls, full-screen playback, and smoother navigation.
