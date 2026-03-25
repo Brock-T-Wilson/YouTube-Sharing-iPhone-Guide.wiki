@@ -1,9 +1,8 @@
+## Table of Contents
 
 
 
 
-
-# YouTube Video Sharing via iPhone (YouTube App)
 
  
 ## YouTube Mobile App
