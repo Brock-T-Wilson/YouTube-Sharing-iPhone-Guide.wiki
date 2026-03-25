@@ -91,10 +91,16 @@ _How to Share a video_
 
 **Action B :**
 
-1. Click on the video.
+1. Click on the video that you want to share.
 2. Click on the arrow (Share icon) at the bottom of the video menu.
+
+![d5d00af8-b6a4-4d65-a395-4a5f6e2c40c6](https://github.com/user-attachments/assets/558ae150-8c84-4f7c-b093-3f98522a508e)
+
+
 3. Select which platform that you want to share your video to, or you can click the "Copy link" button at the bottom of the menu to share a clickable link to your audience instead.
 
+
+![9c50d7d2-5aab-4a74-acdb-4ca53891f0f3](https://github.com/user-attachments/assets/70f2fc9a-9541-48f8-b36c-9d414defe3ea)
 
 
 
