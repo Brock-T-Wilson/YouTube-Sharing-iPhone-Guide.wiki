@@ -82,7 +82,7 @@ _How to Share a video_
 
 1. Click on the video.
 2. Click on the arrow (Share icon) at the bottom of the video menu.
-3. Select which platform you want to share your video to, or you can click the "Copy link" button at the bottom of the menu to share a clickable link to your audience instead.
+3. Select which platform that you want to share your video to, or you can click the "Copy link" button at the bottom of the menu to share a clickable link to your audience instead.
 
 
 
