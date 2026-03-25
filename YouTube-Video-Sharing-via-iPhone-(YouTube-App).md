@@ -74,7 +74,7 @@ _How to Share a video_
 `Prerequisites` There are two ways to find and use the "Share" action on a video that you choose to share. The steps below are organized to inform the user how to use both ways.
 
 **Action A :**
-1. On the bottom right corner of the video you want to share, there are three small dots (pictured below) that you must click first.
+1. On the bottom right corner of the video that you want to share, there are three small dots (pictured below) that you must click first.
 2. Select the icon with the arrow pointed to the right with the word "Share" next to it. 
 3. Finally, from the menu that appears, choose what platform you would like to share the video to and select it, or you can click the "Copy link" button at the bottom of the menu to share a clickable to link to your audience instead.
 
