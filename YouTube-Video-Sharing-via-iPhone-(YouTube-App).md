@@ -27,9 +27,28 @@ _How to download YouTube Mobile App_
 ## Video Access
 _How to find and access a video_ 
 1. Find and click "YouTube" App icon on your iPhone device.
+
+![53165305-2d89-424b-a75b-77d8ded15628](https://github.com/user-attachments/assets/02d999fb-3caa-4359-8637-261b67dcd6a6)
+
+
+
 2. Sign in or continue with the correct YouTube account information that you wish to use.
+
+
+![b6996cd4-74e9-4b78-9c9e-fff162a71dba](https://github.com/user-attachments/assets/00a239c5-83f9-4f95-8540-cc611e1fc810)
+
+
+
 3. Scroll through your YouTube video feed to find the video you want to share or click the search icon and type in the video description that you are searching for. 
+
+![63442a76-6199-4c6a-9c11-6aade9520088](https://github.com/user-attachments/assets/444a8663-bd97-411a-b32f-5ea9f20a1786) 
+![38d2918c-fdc8-452a-aa1d-87260bf7d9c8](https://github.com/user-attachments/assets/54fc9dcf-06a7-4dca-8e96-69cb3127f840)
+
+
+
+
 4. After typing in the description, click on the "search" icon on your iPhone keyboard. After clicking search, videos will appear that match the video description that you have entered.
+
 
 ## Video Sharing
 _How to Share a video_
