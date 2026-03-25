@@ -71,7 +71,7 @@ _How to find and access a video_
 ## Video Sharing
 _How to Share a video_
 
-`Prerequisites` There are two ways to find and use the "Share" action on a video that you choose to share. The steps below are organized to share both ways for the user to be informed.
+`Prerequisites` There are two ways to find and use the "Share" action on a video that you choose to share. The steps below are organized to inform the user how to use both ways.
 
 **Action A :**
 1. On the bottom right corner of the video you want to share, there are three small dots (pictured below) that you must click first.
