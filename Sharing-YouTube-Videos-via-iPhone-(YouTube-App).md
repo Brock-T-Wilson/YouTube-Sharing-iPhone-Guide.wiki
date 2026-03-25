@@ -3,7 +3,9 @@
 
 
 
-# Sharing YouTube Videos via iPhone (YouTube App) 
+# YouTube Video Sharing via iPhone (YouTube App)
+
+ 
 ## YouTube Mobile App
 _Why use YouTube Mobile App?_
 * Optimized for smartphones with gesture controls, full-screen playback, and smoother navigation.
@@ -25,12 +27,35 @@ _How to download YouTube Mobile App_
 3. Find "YouTube" App and click the "Get" icon next to it.
 4. Click "Install" icon and sign into correct Apple account information to allow downloading.
 
-## Video Access and Sharing
-_How to share a video_
+## Video Access
+_How to find and access a video_ 
 1. Find and click "YouTube" App icon on your iPhone device.
 2. Sign in or continue with the correct YouTube account information that you wish to use.
-3. Scroll through your YouTube video feed to find the video you want to share or click the search icon and type in the video description that you are searching for. Once finished typing in the description, click on the "search" icon on your iPhone keyboard.
-4. 
+3. Scroll through your YouTube video feed to find the video you want to share or click the search icon and type in the video description that you are searching for. 
+4. After typing in the description, click on the "search" icon on your iPhone keyboard. After clicking search, videos will appear that match the video description that you have entered.
+
+## Video Sharing
+_How to Share a video_
+
+`Prerequisites` There are two ways to find and use the "Share" action on a video that you choose to share. The steps below are organized to share both ways for the user to be informed.
+
+**Action A :**
+1. On the bottom right corner of the video you want to share, there are three small dots (pictured below) that you must click first.
+2. Select the icon with the arrow pointed to the right with the word "Share" next to it. 
+3. Finally, from the menu that appears, choose what platform you would like to share the video to and select it, or you can click the "Copy link" button at the bottom of the menu to share a clickable to link to your audience instead.
+
+**Action B :**
+
+1. Click on the video.
+2. Click on the arrow (Share icon) at the bottom of the video menu.
+3. Select which platform you want to share your video to, or you can click the "Copy link" button at the bottom of the menu to share a clickable link to your audience instead.
+
+
+
+
+
+
+
 
 [BrockWilson19@gmail.com]
 
