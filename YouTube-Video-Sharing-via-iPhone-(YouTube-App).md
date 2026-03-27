@@ -1,7 +1,15 @@
+_**Disclaimer**: This is example software documentation and help content on GitHub Wiki for Brock Wilson's technical writing portfolio. Brock Wilson is not affiliated with YouTube in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of March 2026._
+
+
+
+
+
 ## Table of Contents
 - [YouTube Mobile App](#youtube-mobile-app)
 - [Video Access](#video-access)
 - [Video Sharing](#video-sharing)
+- [Video Instruction](#video-instruction)
+- [Summary](#summary)
 
 ## YouTube Mobile App
 _Why use YouTube Mobile App?_
@@ -104,11 +112,20 @@ _How to Share a video_
 
 
 
+## Video Instruction
 
 
 
+## Summary
 
-[BrockWilson19@gmail.com]
+This guide demonstrated how to navigate the YouTube Mobile App, access videos, and share them efficiently on iPhone devices.
+You should now be able to easily access and share YouTube videos using the iPhone YouTube App. By following the steps outlined in this guide, sharing content with others becomes quick and seamless.
+
+For professional feedback or employment purposes only, you can reach me at my email address below.
+Thank you for checking out this guide!
+
+-Brock Wilson
+ [BrockWilson19@gmail.com]
 
 
 
