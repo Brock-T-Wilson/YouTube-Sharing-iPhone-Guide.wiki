@@ -87,7 +87,7 @@ _How to Share a video_
 ![f914d0c0-c1b2-4adc-b82c-2e85ca7c5727](https://github.com/user-attachments/assets/a8867d41-5c49-41af-99c2-59d77d7f43a7)
 
 
-2. Select the icon with the arrow pointed to the right with the word "Share" next to it. 
+2. Select the "Share" icon (The arrow pointed to the right with the word "Share" next to it). 
 
 ![8bb5355a-a2f2-42e1-a91b-239e35a28dbb](https://github.com/user-attachments/assets/dfc228d3-b94e-4004-a848-73f5bf6884b7)
 
