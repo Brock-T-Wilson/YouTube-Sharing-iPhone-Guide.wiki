@@ -8,7 +8,7 @@ _**Disclaimer**: This is example software documentation and help content on GitH
 - [YouTube Mobile App](#youtube-mobile-app)
 - [Video Access](#video-access)
 - [Video Sharing](#video-sharing)
-- [Video Instruction](#video-instruction)
+- [Video Guide](#video-guide)
 - [Summary](#summary)
 
 ## YouTube Mobile App
@@ -112,7 +112,7 @@ _How to Share a video_
 
 
 
-## Video Instruction
+## Video Guide
 
 
 
