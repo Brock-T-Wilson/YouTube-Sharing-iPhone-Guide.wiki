@@ -82,12 +82,12 @@ _How to Share a video_
 `Prerequisites` There are two ways to find and use the "Share" action on a video that you choose to share. The steps below are organized to inform the user how to use both ways.
 
 **Action A :**
-1. On the bottom right corner of the video that you want to share, there are three small dots (pictured below) that you must click first.
+1. Click the menu icon on the bottom right of the video.
 
-![Screenshot of clickable icon with three small dots in right corner of video](https://github.com/user-attachments/assets/a8867d41-5c49-41af-99c2-59d77d7f43a7)
+![Screenshot of the menu icon](https://github.com/user-attachments/assets/a8867d41-5c49-41af-99c2-59d77d7f43a7)
 
 
-2. Select the "Share" icon (The arrow pointed to the right with the word "Share" next to it). 
+2. Select the "Share" icon. 
 
 ![Screenshot of share icon on pop up menu](https://github.com/user-attachments/assets/dfc228d3-b94e-4004-a848-73f5bf6884b7)
 
@@ -100,7 +100,7 @@ _How to Share a video_
 **Action B :**
 
 1. Click on the video that you want to share.
-2. Click on the arrow (Share icon) at the bottom of the video menu.
+2. Click on the Share icon at the bottom of the video menu.
 
 ![Screenshot of share icon on video menu](https://github.com/user-attachments/assets/558ae150-8c84-4f7c-b093-3f98522a508e)
 
