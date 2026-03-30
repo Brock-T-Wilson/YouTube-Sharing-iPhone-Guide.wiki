@@ -29,22 +29,22 @@ _Why use YouTube Mobile App?_
 _How to download YouTube Mobile App_
 1. Go to App Store on your Apple iPhone.
 
-![7385ef6d-2891-4414-b77a-33a11a2655a2](https://github.com/user-attachments/assets/61a37f24-f993-4fcc-87df-57203c5ea875)
+![Screenshot of App Store Icon](https://github.com/user-attachments/assets/61a37f24-f993-4fcc-87df-57203c5ea875)
 
 
 2. Type "YouTube" in the search bar at the bottom of the screen.
 
-![c76dc05a-6917-4537-b13f-78243f7f4aba](https://github.com/user-attachments/assets/018d9a38-c67d-4eb0-9cd4-ea67abd34c35)
+![Image of search bar in App Store](https://github.com/user-attachments/assets/018d9a38-c67d-4eb0-9cd4-ea67abd34c35)
 
 
 3. Find "YouTube" App and click the "Get" icon next to it.
 
-![8de21532-6dbc-47ea-8cc0-95cffe03c169](https://github.com/user-attachments/assets/9f4223c2-ff51-47d8-b2dd-fc829e67ef76)
+![Screenshot of YouTube App in App Store and Get button](https://github.com/user-attachments/assets/9f4223c2-ff51-47d8-b2dd-fc829e67ef76)
 
 4. Sign into correct Apple account information and click "Install" to allow downloading.
 
-![70da5674-0307-4b7c-9845-6d0fd45ad86e](https://github.com/user-attachments/assets/2e2d070d-a7c5-46e7-863c-4c68e23778f9)
-![966c8f3e-31cc-482a-ac94-e7c737da6337](https://github.com/user-attachments/assets/7e602001-35ff-4cfb-b760-116057c32c1e)
+![Screenshot of sign in pop up to complete purchase](https://github.com/user-attachments/assets/2e2d070d-a7c5-46e7-863c-4c68e23778f9)
+![Screenshot of Install button](https://github.com/user-attachments/assets/7e602001-35ff-4cfb-b760-116057c32c1e)
 
 
 
