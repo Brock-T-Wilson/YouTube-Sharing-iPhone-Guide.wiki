@@ -1,4 +1,4 @@
-_**Disclaimer**: This is example software documentation and help content on GitHub Wiki for Brock Wilson's technical writing portfolio. Brock Wilson is not affiliated with YouTube in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of March 2026._
+_**Disclaimer**: This is example software documentation and help content on GitHub Wiki for Brock Wilson's technical writing portfolio. Brock Wilson is not affiliated with YouTube in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of March 31, 2026._
 
 
 
