@@ -73,7 +73,7 @@ _How to find and access a video_
 
 
 
-4. After typing in the description, click on the "search" icon on your iPhone keyboard. After clicking search, videos will appear that match the video description that you have entered.
+4. Click the "search" icon on your iPhone keyboard. After clicking search, videos will appear that match the video description that you have entered.
 
 
 ## Video Sharing
