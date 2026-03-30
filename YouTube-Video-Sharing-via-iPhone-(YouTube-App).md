@@ -41,7 +41,7 @@ _How to download YouTube Mobile App_
 
 ![Screenshot of YouTube App in App Store and Get button](https://github.com/user-attachments/assets/9f4223c2-ff51-47d8-b2dd-fc829e67ef76)
 
-4. Sign into correct Apple account information and click "Install" to allow downloading.
+4. Log in to Apple account and click "Install" to allow downloading.
 
 ![Screenshot of sign in pop up to complete purchase](https://github.com/user-attachments/assets/2e2d070d-a7c5-46e7-863c-4c68e23778f9)
 ![Screenshot of Install button](https://github.com/user-attachments/assets/7e602001-35ff-4cfb-b760-116057c32c1e)
@@ -58,10 +58,10 @@ _How to find and access a video_
 
 
 
-2. Sign in or continue with the correct YouTube account information that you wish to use.
+2. Log in to your YouTube account or continue signed out.
 
 
-![Screenshot of Sign in page for Youtube App](https://github.com/user-attachments/assets/00a239c5-83f9-4f95-8540-cc611e1fc810)
+![Screenshot of Sign in page for YouTube App](https://github.com/user-attachments/assets/00a239c5-83f9-4f95-8540-cc611e1fc810)
 
 
 
