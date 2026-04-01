@@ -68,7 +68,7 @@ _How to find and access a video_
 
 
 
-3. Scroll through your YouTube video feed to find the video you want to share or click the search icon and type in the video description that you are searching for. 
+3. Scroll through the YouTube video feed to find the video you want to share or click the search icon and type in the video description that you are searching for. 
 
 ![Image of search icon on video feed](https://github.com/user-attachments/assets/444a8663-bd97-411a-b32f-5ea9f20a1786) 
 ![Screenshot of search bar](https://github.com/user-attachments/assets/54fc9dcf-06a7-4dca-8e96-69cb3127f840)
