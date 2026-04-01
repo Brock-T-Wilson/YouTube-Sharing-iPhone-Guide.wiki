@@ -95,7 +95,7 @@ _How to Share a video_
 ![Screenshot of share icon on pop up menu](https://github.com/user-attachments/assets/dfc228d3-b94e-4004-a848-73f5bf6884b7)
 
 
-3. Finally, from the menu that appears, choose what platform you would like to share the video to and select it, or you can click the "Copy link" button at the bottom of the menu to share a clickable link to your audience instead.
+3. A menu will appear. Choose which platform you would like to share the video to and select it or click "Copy link" to share elsewhere. 
 
 ![Screenshot of share options on pop up menu](https://github.com/user-attachments/assets/7cff88e0-e62e-4c0c-8de7-a885af37ba9e)
 
@@ -108,7 +108,7 @@ _How to Share a video_
 ![Screenshot of share icon on video menu](https://github.com/user-attachments/assets/558ae150-8c84-4f7c-b093-3f98522a508e)
 
 
-3. Select which platform that you want to share your video to, or you can click the "Copy link" button at the bottom of the menu to share a clickable link to your audience instead.
+3. A menu will appear. Choose which platform you would like to share the video to and select it or click "Copy link" to share elsewhere.
 
 
 ![Screenshot of share options on pop up menu](https://github.com/user-attachments/assets/70f2fc9a-9541-48f8-b36c-9d414defe3ea)
