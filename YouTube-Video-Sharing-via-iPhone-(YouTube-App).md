@@ -37,7 +37,7 @@ _How to download YouTube Mobile App_
 ![Image of search bar in App Store](https://github.com/user-attachments/assets/018d9a38-c67d-4eb0-9cd4-ea67abd34c35)
 
 
-3. Find "YouTube" App and click the "Get" icon next to it.
+3. Find "YouTube" App and click the "Get" icon.
 
 ![Screenshot of YouTube App in App Store and Get button](https://github.com/user-attachments/assets/9f4223c2-ff51-47d8-b2dd-fc829e67ef76)
 
@@ -68,7 +68,7 @@ _How to find and access a video_
 
 
 
-3. Scroll through the YouTube video feed to find the video you want to share or click the search icon and type in the video description that you are searching for. 
+3. Find the video you want to share from the YouTube feed or type in a video description in the search bar. 
 
 ![Image of search icon on video feed](https://github.com/user-attachments/assets/444a8663-bd97-411a-b32f-5ea9f20a1786) 
 ![Screenshot of search bar](https://github.com/user-attachments/assets/54fc9dcf-06a7-4dca-8e96-69cb3127f840)
@@ -85,7 +85,7 @@ _How to Share a video_
 `Prerequisites` There are two ways to find and use the "Share" action on a video that you choose to share. The steps below are organized to inform the user how to use both ways.
 
 **Action A :**
-1. Click the menu icon on the bottom right of the video.
+1. Click the "Menu" icon.
 
 ![Screenshot of the menu icon](https://github.com/user-attachments/assets/a8867d41-5c49-41af-99c2-59d77d7f43a7)
 
