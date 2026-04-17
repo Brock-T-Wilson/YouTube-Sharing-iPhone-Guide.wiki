@@ -120,7 +120,7 @@ _How to Share a video_
 Here is a video guide to help you! Click the thumbnail and it will redirect you to YouTube.
 
 [![Watch the video](https://img.youtube.com/vi/kKImtMJ8Zj4/hqdefault.jpg)](https://www.youtube.com/watch?v=kKImtMJ8Zj4)
--_Video tutorial by Alan Spicer on YouTube_
+-_Video tutorial by Alan Spicer on YouTube_.
 
 ## Summary
 
