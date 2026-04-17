@@ -82,7 +82,7 @@ _How to find and access a video_
 ## Video Sharing
 _How to Share a video_
 
-`Prerequisites` There are two ways to find and use the "Share" action on a video that you choose to share. The steps below are organized to inform the user how to use both ways.
+`Note` There are two ways to find and use the "Share" action on a video that you choose to share. The steps below are organized to inform the user how to use both ways.
 
 **Action A :**
 1. Click the "Menu" icon.
@@ -120,6 +120,7 @@ _How to Share a video_
 Here is a video guide to help you! Click the thumbnail and it will redirect you to YouTube.
 
 [![Watch the video](https://img.youtube.com/vi/kKImtMJ8Zj4/hqdefault.jpg)](https://www.youtube.com/watch?v=kKImtMJ8Zj4)
+-_Video tutorial by Alan Spicer on YouTube_
 
 ## Summary
 
