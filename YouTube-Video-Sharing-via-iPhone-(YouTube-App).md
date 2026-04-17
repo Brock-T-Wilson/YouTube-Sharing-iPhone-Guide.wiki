@@ -117,7 +117,9 @@ _How to Share a video_
 
 ## Video Guide
 
-
+<div align="left">
+        <a href="https://www.youtube.com/watch?v=kKImtMJ8Zj4">
+                <img src="https://img.youtube.com/vi/kKImtMJ8Zj4.jpg"style="width:100%;">
 
 ## Summary
 
