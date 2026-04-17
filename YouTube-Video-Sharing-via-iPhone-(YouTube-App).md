@@ -1,4 +1,4 @@
-_**Disclaimer**: This is example software documentation and help content on GitHub Wiki for Brock Wilson's technical writing portfolio. Brock Wilson is not affiliated with YouTube in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of March 31, 2026._
+_**Disclaimer**: This is example software documentation and help content on GitHub Wiki for Brock Wilson's technical writing portfolio. Brock Wilson is not affiliated with YouTube in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of April 17, 2026._
 
 
 
@@ -117,7 +117,7 @@ _How to Share a video_
 
 ## Video Guide
 
-Here is a video guide to follow along with as well.
+Here is a video guide to help you! Click the thumbnail and it will redirect you to YouTube.
 
 [![Watch the video](https://img.youtube.com/vi/kKImtMJ8Zj4/hqdefault.jpg)](https://www.youtube.com/watch?v=kKImtMJ8Zj4)
 
